@@ -1,0 +1,22 @@
+[
+  {"id": 1, "customer_name": "Ayşe Yılmaz", "appointment_date": "2026-12-01", "appointment_time": "09:00", "service": "Muayene", "status": "Tamamlandı"},
+  {"id": 2, "customer_name": "Mehmet Kaya", "appointment_date": "2026-12-01", "appointment_time": "10:00", "service": "Diş Temizliği", "status": "Tamamlandı"},
+  {"id": 3, "customer_name": "Zeynep Demir", "appointment_date": "2026-12-01", "appointment_time": "11:00", "service": "Kontrol", "status": "Tamamlandı"},
+  {"id": 4, "customer_name": "Ali Çelik", "appointment_date": "2026-12-01", "appointment_time": "13:00", "service": "Dolgu", "status": "Tamamlandı"},
+  {"id": 5, "customer_name": "Elif Şahin", "appointment_date": "2026-12-01", "appointment_time": "14:00", "service": "Muayene", "status": "Tamamlandı"},
+  {"id": 6, "customer_name": "Can Arslan", "appointment_date": "2026-12-02", "appointment_time": "09:00", "service": "Kontrol", "status": "Tamamlandı"},
+  {"id": 7, "customer_name": "Defne Aydın", "appointment_date": "2026-12-02", "appointment_time": "10:00", "service": "Diş Temizliği", "status": "Tamamlandı"},
+  {"id": 8, "customer_name": "Ece Koç", "appointment_date": "2026-12-02", "appointment_time": "11:00", "service": "Dolgu", "status": "Tamamlandı"},
+  {"id": 9, "customer_name": "Mert Kurt", "appointment_date": "2026-12-02", "appointment_time": "13:00", "service": "Muayene", "status": "Tamamlandı"},
+  {"id": 10, "customer_name": "Selin Özdemir", "appointment_date": "2026-12-02", "appointment_time": "14:00", "service": "Kontrol", "status": "Tamamlandı"},
+  {"id": 11, "customer_name": "Emir Polat", "appointment_date": "2026-12-03", "appointment_time": "09:00", "service": "Diş Temizliği", "status": "Tamamlandı"},
+  {"id": 12, "customer_name": "Duru Yıldız", "appointment_date": "2026-12-03", "appointment_time": "10:00", "service": "Muayene", "status": "Tamamlandı"},
+  {"id": 13, "customer_name": "Bora Aksoy", "appointment_date": "2026-12-03", "appointment_time": "11:00", "service": "Dolgu", "status": "Tamamlandı"},
+  {"id": 14, "customer_name": "Ada Güneş", "appointment_date": "2026-12-03", "appointment_time": "13:00", "service": "Kontrol", "status": "Tamamlandı"},
+  {"id": 15, "customer_name": "Eren Bulut", "appointment_date": "2026-12-03", "appointment_time": "14:00", "service": "Diş Temizliği", "status": "Tamamlandı"},
+  {"id": 16, "customer_name": "İrem Taş", "appointment_date": "2026-12-04", "appointment_time": "09:00", "service": "Muayene", "status": "Aktif"},
+  {"id": 17, "customer_name": "Kerem Aslan", "appointment_date": "2026-12-04", "appointment_time": "10:00", "service": "Kontrol", "status": "Aktif"},
+  {"id": 18, "customer_name": "Sude Kılıç", "appointment_date": "2026-12-04", "appointment_time": "11:00", "service": "Dolgu", "status": "Aktif"},
+  {"id": 19, "customer_name": "Deniz Eren", "appointment_date": "2026-12-04", "appointment_time": "13:00", "service": "Diş Temizliği", "status": "İptal"},
+  {"id": 20, "customer_name": "Naz Yalçın", "appointment_date": "2026-12-04", "appointment_time": "14:00", "service": "Muayene", "status": "Aktif"}
+]
